@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trip reel</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Georgia, "Times New Roman", serif;
+      background: #10202b;
+      color: #fff8f0;
+    }
+    main {
+      max-width: 440px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 34px;
+      font-weight: normal;
+    }
+    p {
+      margin: 0 0 18px;
+      font-family: system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+      color: #d5dee6;
+    }
+    video {
+      width: 100%;
+      max-height: 72vh;
+      border-radius: 18px;
+      background: #000;
+    }
+    a.download {
+      display: block;
+      margin-top: 16px;
+      padding: 16px 18px;
+      border-radius: 999px;
+      background: #fff8f0;
+      color: #10202b;
+      font-family: system-ui, sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Your trip reel</h1>
+    <p>Press play to watch it. To keep it on your phone, tap Download. On an iPhone, if it only plays, tap the share button and choose Save Video.</p>
+    <video src="/__cursor/assets/reel.mp4" controls playsinline preload="metadata"></video>
+    <a class="download" href="/__cursor/assets/reel.mp4" download="family-trip-reel.mp4">Download video</a>
+  </main>
+</body>
+</html>
